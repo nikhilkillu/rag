@@ -1,0 +1,16 @@
+Corrective RAG (CRAG) is a retrieval-augmented generation pattern in which
+an additional grading step evaluates the relevance of retrieved documents
+before they are passed to the generator. If the grader judges the
+documents as irrelevant or insufficient, the system can rewrite the
+question and search again, or fall back to other knowledge sources.
+
+A typical Corrective RAG pipeline contains the following components:
+
+  * Retriever: pulls candidate documents from a vector store.
+  * Grader: scores each document for relevance to the question.
+  * Query rewriter: produces an improved question when retrieval fails.
+  * Generator: produces the final answer using only relevant documents.
+  * Validator: checks that the answer is grounded in the documents.
+
+This pattern reduces hallucination and improves factual accuracy compared
+with naive RAG.

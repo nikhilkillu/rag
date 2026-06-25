@@ -1,0 +1,11 @@
+Token tracking is the practice of recording the number of input and output
+tokens consumed by every LLM call in an application. In LangChain, this
+is usually done with a callback handler that hooks into ``on_llm_start``
+and ``on_llm_end`` events. Modern LangChain ``AIMessage`` objects expose
+a ``usage_metadata`` field with ``input_tokens``, ``output_tokens`` and
+``total_tokens``. For OpenAI-style providers the legacy
+``llm_output['token_usage']`` dict also reports prompt and completion
+tokens.
+
+Tracking tokens per agent enables cost attribution, alerting on
+runaway loops, and after-the-fact analysis of latency hot spots.
