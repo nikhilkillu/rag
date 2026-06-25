@@ -1,0 +1,12 @@
+LangGraph is an open-source framework for building stateful, multi-agent
+applications with large language models. It models agent behaviour as a
+graph of nodes and edges, where each node is a callable that transforms a
+shared state object and edges (which can be conditional) route control
+flow between nodes. LangGraph is designed to work with LangChain runnables
+and supports cycles, persistence, time-travel, and human-in-the-loop
+checkpoints.
+
+Compared with linear chains, LangGraph makes it easier to express
+loops (e.g. self-correction, retries) and explicit branching, which is
+why it has become a popular choice for advanced RAG patterns such as
+Corrective RAG, Self-RAG, and agentic RAG.

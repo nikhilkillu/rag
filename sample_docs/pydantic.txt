@@ -1,0 +1,10 @@
+Pydantic is a Python library for data validation and settings management
+using Python type hints. Pydantic v2 introduced a Rust-based core that
+makes validation an order of magnitude faster than v1. It is widely used
+to define structured outputs for LLM calls because models can be asked
+to return JSON that conforms to a Pydantic schema, which can then be
+validated and converted to typed Python objects.
+
+The companion package ``pydantic-settings`` provides a ``BaseSettings``
+class that loads configuration from environment variables and ``.env``
+files with full type validation.
